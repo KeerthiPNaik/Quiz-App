@@ -24,4 +24,4 @@ The app presents multiple-choice questions one by one and provides immediate fee
 
 ## Live Demo
 
-[View Live App](https://KeerthiPNaik.github.io/To-Do-App/)
+[View Live App](https://KeerthiPNaik.github.io/Quiz-App/)
