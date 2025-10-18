@@ -22,3 +22,6 @@ The app presents multiple-choice questions one by one and provides immediate fee
 4. The next question is loaded automatically.
 5. At the end, the total score (correct vs. wrong) is shown.
 
+## Live Demo
+
+[View Live App](https://KeerthiPnaik.github.io/To-Do-App/)
